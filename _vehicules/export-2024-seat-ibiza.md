@@ -12,7 +12,7 @@ fuel: Essence
 exterior_color: "GRIS "
 interior_color: NOIR
 price: "14300"
-disponibilite: stock
+disponibilite: vendu
 image: images/seat-ibiza-fr.webp
 gallery:
   - images/img_9925.webp
