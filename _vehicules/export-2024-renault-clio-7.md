@@ -15,11 +15,11 @@ price: "11300"
 disponibilite: stock
 image: images/lissssssssssssssssssssssssss.webp
 gallery:
-  - images/img_0367.jpeg
-  - images/img_0369.jpeg
-  - images/img_0371.jpeg
-  - images/img_0376.jpeg
-  - images/img_0372.jpeg
-  - images/img_0378.jpeg
-  - images/img_0379.jpeg
+  - images/img_0367.webp
+  - images/img_0369.webp
+  - images/img_0371.webp
+  - images/img_0376.webp
+  - images/img_0372.webp
+  - images/img_0378.webp
+  - images/img_0379.webp
 ---
