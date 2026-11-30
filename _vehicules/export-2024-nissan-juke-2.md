@@ -11,7 +11,7 @@ fuel: Essence
 exterior_color: GRIS SOURIS
 interior_color: NOIR
 price: "13500"
-disponibilite: stock
+disponibilite: vendu
 image: images/v-n.webp
 gallery:
   - images/img_8894.webp
