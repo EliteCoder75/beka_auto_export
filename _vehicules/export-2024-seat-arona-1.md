@@ -12,16 +12,16 @@ exterior_color: NOIR
 interior_color: NOIR
 price: "12300"
 disponibilite: stock
-image: images/seatttttttttttttttttt-arona.jpg
+image: images/seatttttttttttttttttt-arona.webp
 gallery:
-  - images/img_0655.jpeg
-  - images/img_0656.jpeg
-  - images/img_0659.jpeg
-  - images/img_0661.jpeg
-  - images/img_0663.jpeg
-  - images/img_0662.jpeg
-  - images/img_0673.jpeg
-  - images/img_0674.jpeg
-  - images/img_0668.jpeg
-  - images/img_0670.jpeg
+  - images/img_0655.webp
+  - images/img_0656.webp
+  - images/img_0659.webp
+  - images/img_0661.webp
+  - images/img_0663.webp
+  - images/img_0662.webp
+  - images/img_0673.webp
+  - images/img_0674.webp
+  - images/img_0668.webp
+  - images/img_0670.webp
 ---
