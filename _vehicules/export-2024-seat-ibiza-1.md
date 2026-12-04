@@ -12,14 +12,14 @@ exterior_color: NOIR
 interior_color: NOIR
 price: "13900"
 disponibilite: stock
-image: images/seaaaaaat.jpg
+image: images/seaaaaaat.webp
 gallery:
-  - images/img_0607.jpeg
-  - images/img_0609.jpeg
-  - images/img_0610.jpeg
-  - images/img_0611.jpeg
-  - images/img_0616.jpeg
-  - images/img_0614.jpeg
-  - images/img_0615.jpeg
-  - images/img_0617.jpeg
+  - images/img_0607.webp
+  - images/img_0609.webp
+  - images/img_0610.webp
+  - images/img_0611.webp
+  - images/img_0616.webp
+  - images/img_0614.webp
+  - images/img_0615.webp
+  - images/img_0617.webp
 ---
