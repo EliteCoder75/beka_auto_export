@@ -12,12 +12,12 @@ exterior_color: BLEU
 interior_color: NOIR
 price: "14000"
 disponibilite: stock
-image: images/taigooooooooooooo.jpg
+image: images/taigooooooooooooo.webp
 gallery:
-  - images/img_0509.jpeg
-  - images/img_0513.jpeg
-  - images/img_0510.jpeg
-  - images/img_0652.jpeg
-  - images/img_0653.jpeg
-  - images/img_0654.jpeg
+  - images/img_0509.webp
+  - images/img_0513.webp
+  - images/img_0510.webp
+  - images/img_0652.webp
+  - images/img_0653.webp
+  - images/img_0654.webp
 ---
