@@ -10,11 +10,11 @@ motor: "1.0 TSI 95 CH "
 fuel: Essence
 price: "12300"
 disponibilite: stock
-image: images/ibizaaaaaaaaaaaaaaaaaaaaaaaaaaaa.jpg
+image: images/ibizaaaaaaaaaaaaaaaaaaaaaaaaaaaa.webp
 gallery:
-  - images/img_0598.jpeg
-  - images/img_0597.jpeg
-  - images/img_0599.jpeg
-  - images/img_0601-1-.jpeg
-  - images/img_0593.jpeg
+  - images/img_0598.webp
+  - images/img_0597.webp
+  - images/img_0599.webp
+  - images/img_0601-1-.webp
+  - images/img_0593.webp
 ---
