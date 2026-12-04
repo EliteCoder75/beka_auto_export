@@ -10,13 +10,13 @@ motor: "1.5 TSI 115 CH "
 fuel: Essence
 price: "14500"
 disponibilite: stock
-image: images/seat-leon-22.jpg
+image: images/seat-leon-22.webp
 gallery:
-  - images/img_0632.jpeg
-  - images/img_0633.jpeg
-  - images/img_0635.jpeg
-  - images/img_0636.jpeg
-  - images/img_0626.jpeg
-  - images/img_0625.jpeg
-  - images/img_0630.jpeg
+  - images/img_0632.webp
+  - images/img_0633.webp
+  - images/img_0635.webp
+  - images/img_0636.webp
+  - images/img_0626.webp
+  - images/img_0625.webp
+  - images/img_0630.webp
 ---
