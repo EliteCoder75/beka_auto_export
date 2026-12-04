@@ -12,14 +12,14 @@ exterior_color: "NOIR "
 interior_color: "NOIR "
 price: "14500"
 disponibilite: stock
-image: images/skoda-kamiqqqqqqqqqqqqq.jpg
+image: images/skoda-kamiqqqqqqqqqqqqq.webp
 gallery:
-  - images/img_0522.jpeg
-  - images/img_0525.jpeg
-  - images/img_0642.jpeg
-  - images/img_0643.jpeg
-  - images/img_0530.jpeg
-  - images/img_0644.jpeg
-  - images/img_0645.jpeg
-  - images/img_0528.jpeg
+  - images/img_0522.webp
+  - images/img_0525.webp
+  - images/img_0642.webp
+  - images/img_0643.webp
+  - images/img_0530.webp
+  - images/img_0644.webp
+  - images/img_0645.webp
+  - images/img_0528.webp
 ---
