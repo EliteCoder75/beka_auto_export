@@ -12,14 +12,14 @@ exterior_color: BEIGE
 interior_color: "NOIR "
 price: "13200"
 disponibilite: stock
-image: images/volkswagen-polo-beige.jpg
+image: images/volkswagen-polo-beige.webp
 gallery:
-  - images/img_0720.jpeg
-  - images/img_0722.jpeg
-  - images/img_0724-1-.jpeg
-  - images/img_0725.jpeg
-  - images/img_0726.jpeg
-  - images/img_0736.jpeg
-  - images/img_0734.jpeg
-  - images/img_0732.jpeg
+  - images/img_0720.webp
+  - images/img_0722.webp
+  - images/img_0724-1-.webp
+  - images/img_0725.webp
+  - images/img_0726.webp
+  - images/img_0736.webp
+  - images/img_0734.webp
+  - images/img_0732.webp
 ---
