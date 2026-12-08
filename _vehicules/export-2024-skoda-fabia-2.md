@@ -12,7 +12,7 @@ fuel: Essence
 exterior_color: GRIS SCHISTE
 interior_color: NOIR
 price: "11800"
-disponibilite: stock
+disponibilite: vendu
 image: images/sans-titre-4-.webp
 gallery:
   - images/whatsapp-image-2026-11-23-at-17.05.40.webp
