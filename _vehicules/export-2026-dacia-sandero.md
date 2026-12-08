@@ -12,7 +12,7 @@ fuel: Essence
 exterior_color: GRIS
 interior_color: NOIR
 price: "13700"
-disponibilite: stock
+disponibilite: vendu
 image: images/design-sans-titre-19-.webp
 gallery:
   - images/whatsapp-image-2026-11-04-at-.webp
