@@ -12,7 +12,7 @@ fuel: Essence
 exterior_color: GRIS ARGENT
 interior_color: NOIR
 price: "11800"
-disponibilite: stock
+disponibilite: vendu
 image: images/skoda-compacte-argentée-en-studio.webp
 gallery:
   - images/whatsapp-image-2026-11-24-at-12.57.22.webp
