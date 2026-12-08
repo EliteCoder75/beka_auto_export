@@ -13,10 +13,10 @@ exterior_color: GRIS
 interior_color: NOIR
 price: "13900"
 disponibilite: stock
-image: images/renault-ar.jpg
+image: images/renault-ar.webp
 gallery:
-  - images/img_0778.jpeg
-  - images/img_0779.jpeg
-  - images/img_0780.jpeg
-  - images/img_0781.jpeg
+  - images/img_0778.webp
+  - images/img_0779.webp
+  - images/img_0780.webp
+  - images/img_0781.webp
 ---
