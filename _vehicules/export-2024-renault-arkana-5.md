@@ -13,7 +13,7 @@ fuel: Essence
 exterior_color: BLEU ZANZIBAR
 interior_color: NOIR
 price: "15000"
-disponibilite: stock
+disponibilite: vendu
 image: images/sans-titre-9-.webp
 gallery:
   - images/whatsapp-image-2026-11-28-at-12.37.17.webp
