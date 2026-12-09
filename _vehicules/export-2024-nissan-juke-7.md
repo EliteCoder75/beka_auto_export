@@ -12,11 +12,11 @@ exterior_color: GRIS
 interior_color: NOIR
 price: "13900"
 disponibilite: stock
-image: images/nisann-gris.jpg
+image: images/nisann-gris.webp
 gallery:
-  - images/img_0799.jpeg
-  - images/img_0800.jpeg
-  - images/img_0801.jpeg
-  - images/img_0802.jpeg
-  - images/img_0803.jpeg
+  - images/img_0799.webp
+  - images/img_0800.webp
+  - images/img_0801.webp
+  - images/img_0802.webp
+  - images/img_0803.webp
 ---
