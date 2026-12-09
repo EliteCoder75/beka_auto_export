@@ -13,11 +13,11 @@ exterior_color: GRIS
 interior_color: NOIR
 price: "13200"
 disponibilite: stock
-image: images/renault-captur-technooo.jpg
+image: images/renault-captur-technooo.webp
 gallery:
-  - images/img_0819.jpeg
-  - images/img_0820.jpeg
-  - images/img_0821.jpeg
-  - images/img_0825.jpeg
-  - images/img_0824.jpeg
+  - images/img_0819.webp
+  - images/img_0820.webp
+  - images/img_0821.webp
+  - images/img_0825.webp
+  - images/img_0824.webp
 ---
