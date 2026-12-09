@@ -12,13 +12,13 @@ exterior_color: "BLANC "
 interior_color: "NOIR "
 price: "13900"
 disponibilite: stock
-image: images/nisannnn-juke-blancccccc.jpg
+image: images/nisannnn-juke-blancccccc.webp
 gallery:
-  - images/img_0828.jpeg
-  - images/img_0829.jpeg
-  - images/img_0830.jpeg
-  - images/img_0831.jpeg
-  - images/img_0837.jpeg
-  - images/img_0835.jpeg
-  - images/img_0832.jpeg
+  - images/img_0828.webp
+  - images/img_0829.webp
+  - images/img_0830.webp
+  - images/img_0831.webp
+  - images/img_0837.webp
+  - images/img_0835.webp
+  - images/img_0832.webp
 ---
