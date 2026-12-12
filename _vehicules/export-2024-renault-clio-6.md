@@ -12,7 +12,7 @@ fuel: Essence
 exterior_color: "NOIR "
 interior_color: "NOIR "
 price: "11700"
-disponibilite: stock
+disponibilite: vendu
 image: images/renault-clio-noirrrrrr.webp
 gallery:
   - images/img_6347-1-.webp
