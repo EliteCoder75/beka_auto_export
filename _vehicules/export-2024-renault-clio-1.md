@@ -12,6 +12,6 @@ fuel: Essence
 exterior_color: "GRIS NARDO "
 interior_color: "NOIR "
 price: "11900"
-disponibilite: stock
+disponibilite: vendu
 image: images/bekaaaaaaaa-c.webp
 ---
