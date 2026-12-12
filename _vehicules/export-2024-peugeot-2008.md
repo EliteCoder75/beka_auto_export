@@ -12,7 +12,7 @@ fuel: Essence
 exterior_color: GRIS
 interior_color: NOIR
 price: "10900"
-disponibilite: stock
+disponibilite: vendu
 image: images/2008-allure-gris.webp
 gallery:
   - images/img_4480.webp
