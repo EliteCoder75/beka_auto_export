@@ -13,6 +13,6 @@ fuel: Essence
 exterior_color: GRIS
 interior_color: NOIR
 price: "13700"
-disponibilite: stock
+disponibilite: vendu
 image: images/beka-sandero.webp
 ---
