@@ -12,6 +12,6 @@ fuel: Essence
 exterior_color: NOIR
 interior_color: NOIR
 price: "13700"
-disponibilite: stock
+disponibilite: vendu
 image: images/dacia-noir-1.webp
 ---
