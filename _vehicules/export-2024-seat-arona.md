@@ -11,7 +11,7 @@ fuel: Essence
 exterior_color: "BLANC "
 interior_color: "NOIR "
 price: "12800"
-disponibilite: stock
+disponibilite: vendu
 image: images/seat-arona-blanche.webp
 gallery:
   - images/img_0586.webp
