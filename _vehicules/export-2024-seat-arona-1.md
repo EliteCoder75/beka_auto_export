@@ -11,7 +11,7 @@ fuel: Essence
 exterior_color: NOIR
 interior_color: NOIR
 price: "12300"
-disponibilite: stock
+disponibilite: vendu
 image: images/seatttttttttttttttttt-arona.webp
 gallery:
   - images/img_0655.webp
