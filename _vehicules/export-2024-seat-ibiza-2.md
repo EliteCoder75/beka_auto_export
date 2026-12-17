@@ -9,7 +9,7 @@ transmission: Manuelle
 motor: "1.0 TSI 95 CH "
 fuel: Essence
 price: "12300"
-disponibilite: stock
+disponibilite: vendu
 image: images/ibizaaaaaaaaaaaaaaaaaaaaaaaaaaaa.webp
 gallery:
   - images/img_0598.webp
