@@ -12,7 +12,7 @@ fuel: Essence
 exterior_color: GRIS
 interior_color: "NOIR "
 price: "13900"
-disponibilite: stock
+disponibilite: vendu
 image: images/renault-evolutionnnnnnnnnn.webp
 gallery:
   - images/img_0766.webp
