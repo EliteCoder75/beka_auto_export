@@ -10,7 +10,7 @@ motor: "1.3 TCE 150 CH "
 fuel: Essence
 exterior_color: "GRIS NARDO "
 interior_color: NOIR
-price: "24500"
+price: "24000"
 disponibilite: stock
 image: images/renault-boreal-µ.webp
 gallery:
