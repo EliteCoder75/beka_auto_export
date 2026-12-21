@@ -13,5 +13,5 @@ exterior_color: "BEIGE "
 interior_color: "NOIR "
 price: "12600"
 disponibilite: stock
-image: images/polo-beige.jpg
+image: images/polo-beige.webp
 ---
