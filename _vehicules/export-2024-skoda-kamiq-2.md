@@ -13,16 +13,16 @@ exterior_color: GRIS
 interior_color: NOIR
 price: "14500"
 disponibilite: stock
-image: images/sans-titre-23-.png
+image: images/sans-titre-23-.webp
 gallery:
-  - images/whatsapp-image-2026-12-26-at-11.09.07.jpeg
-  - images/whatsapp-image-2026-12-26-at-11.17.01.jpeg
-  - images/whatsapp-image-2026-12-26-at-11.17.01-2-.jpeg
-  - images/whatsapp-image-2026-12-26-at-11.17.02.jpeg
-  - images/whatsapp-image-2026-12-26-at-11.17.02-1-.jpeg
-  - images/whatsapp-image-2026-12-26-at-11.17.02-2-.jpeg
-  - images/whatsapp-image-2026-12-26-at-11.17.02-3-.jpeg
-  - images/whatsapp-image-2026-12-26-at-11.17.02-5-.jpeg
-  - images/whatsapp-image-2026-12-26-at-11.17.02-6-.jpeg
-  - images/whatsapp-image-2026-12-26-at-11.17.02-7-.jpeg
+  - images/whatsapp-image-2026-12-26-at-11.09.07.webp
+  - images/whatsapp-image-2026-12-26-at-11.17.01.webp
+  - images/whatsapp-image-2026-12-26-at-11.17.01-2-.webp
+  - images/whatsapp-image-2026-12-26-at-11.17.02.webp
+  - images/whatsapp-image-2026-12-26-at-11.17.02-1-.webp
+  - images/whatsapp-image-2026-12-26-at-11.17.02-2-.webp
+  - images/whatsapp-image-2026-12-26-at-11.17.02-3-.webp
+  - images/whatsapp-image-2026-12-26-at-11.17.02-5-.webp
+  - images/whatsapp-image-2026-12-26-at-11.17.02-6-.webp
+  - images/whatsapp-image-2026-12-26-at-11.17.02-7-.webp
 ---
