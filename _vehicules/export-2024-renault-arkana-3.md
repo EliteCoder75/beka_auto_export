@@ -11,7 +11,7 @@ fuel: Essence
 exterior_color: GRIS
 interior_color: GRIS
 price: "14400"
-disponibilite: stock
+disponibilite: vendu
 image: images/renault-arkana.webp
 gallery:
   - images/img_9667.webp
