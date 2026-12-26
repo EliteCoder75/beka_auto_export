@@ -12,7 +12,7 @@ fuel: Essence
 exterior_color: BLEU
 interior_color: NOIR
 price: "14200"
-disponibilite: stock
+disponibilite: vendu
 image: images/sans-titre-2-.webp
 gallery:
   - images/jf.webp
