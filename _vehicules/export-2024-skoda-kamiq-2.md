@@ -11,7 +11,7 @@ motor: 1.0 TSI 95 CH
 fuel: Essence
 exterior_color: GRIS
 interior_color: NOIR
-price: "14500"
+price: "13500"
 disponibilite: stock
 image: images/sans-titre-23-.webp
 gallery:
