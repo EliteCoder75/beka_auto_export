@@ -6,7 +6,7 @@ model: POLO
 year: 2024
 kilometrage: "76607"
 transmission: Automatique
-motor: "1.0 TSI 110 CH "
+motor: "1.0 TSI 95 CH "
 fuel: Essence
 exterior_color: BEIGE
 interior_color: "NOIR "
