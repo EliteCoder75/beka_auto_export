@@ -12,7 +12,7 @@ fuel: Essence
 exterior_color: "NOIR "
 interior_color: "NOIR "
 price: "11500"
-disponibilite: stock
+disponibilite: vendu
 image: images/fiat-500x.webp
 gallery:
   - images/img_2430-1-.webp
