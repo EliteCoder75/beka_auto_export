@@ -12,6 +12,6 @@ fuel: Essence
 exterior_color: GRIS ARGENT
 interior_color: NOIR
 price: "13200"
-disponibilite: stock
+disponibilite: vendu
 image: images/sans-titre-18-.webp
 ---
