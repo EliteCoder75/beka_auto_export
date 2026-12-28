@@ -11,7 +11,7 @@ fuel: Essence
 exterior_color: BLEU
 interior_color: NOIR
 price: "14000"
-disponibilite: stock
+disponibilite: vendu
 image: images/taigooooooooooooo.webp
 gallery:
   - images/img_0509.webp
