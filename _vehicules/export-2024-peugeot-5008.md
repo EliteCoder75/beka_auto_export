@@ -11,7 +11,7 @@ motor: "1.2 PURTECK 130 CH "
 fuel: Essence
 exterior_color: GRIS
 price: "13500"
-disponibilite: stock
+disponibilite: vendu
 image: images/5008-gris.webp
 gallery:
   - images/img_3434.webp
