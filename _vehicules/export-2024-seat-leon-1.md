@@ -9,7 +9,7 @@ transmission: Manuelle
 motor: "1.5 TSI 115 CH "
 fuel: Essence
 price: "14500"
-disponibilite: stock
+disponibilite: vendu
 image: images/seat-leon-22.webp
 gallery:
   - images/img_0632.webp
