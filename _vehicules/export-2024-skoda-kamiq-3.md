@@ -7,7 +7,7 @@ finition: STYLE
 year: 2024
 kilometrage: "29000"
 transmission: Manuelle
-motor: 1.0 TSI 96CH
+motor: 1.0 TSI 95CH
 fuel: Essence
 exterior_color: BLANC
 interior_color: NOIR
