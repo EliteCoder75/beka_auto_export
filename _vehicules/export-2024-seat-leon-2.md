@@ -15,7 +15,7 @@ price: "14900"
 disponibilite: stock
 image: images/seat-leon-noir.webp
 gallery:
-  - images/img_1437.jpeg
-  - images/img_1438.jpeg
-  - images/img_1439.jpeg
+  - images/img_1437.webp
+  - images/img_1438.webp
+  - images/img_1439.webp
 ---
