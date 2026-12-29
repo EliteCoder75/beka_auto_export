@@ -13,5 +13,5 @@ exterior_color: "NOIR "
 interior_color: "NOIR "
 price: "14900"
 disponibilite: stock
-image: images/seat-leon-noir.jpg
+image: images/seat-leon-noir.webp
 ---
