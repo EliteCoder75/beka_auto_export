@@ -15,11 +15,11 @@ price: "17100"
 disponibilite: stock
 image: images/skoda-monte-carlo-bleu.webp
 gallery:
-  - images/img_1404.jpeg
-  - images/img_1405.jpeg
-  - images/img_1407.jpeg
-  - images/img_1406.jpeg
-  - images/img_1422.jpeg
-  - images/img_1418.jpeg
-  - images/img_1410.jpeg
+  - images/img_1404.webp
+  - images/img_1405.webp
+  - images/img_1407.webp
+  - images/img_1406.webp
+  - images/img_1422.webp
+  - images/img_1418.webp
+  - images/img_1410.webp
 ---
