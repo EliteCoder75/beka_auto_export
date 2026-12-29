@@ -13,5 +13,5 @@ exterior_color: "BLEU "
 interior_color: "NOIR "
 price: "17100"
 disponibilite: stock
-image: images/skoda-monte-carlo-bleu.jpg
+image: images/skoda-monte-carlo-bleu.webp
 ---
