@@ -12,13 +12,13 @@ exterior_color: NOIR
 interior_color: NOIR
 price: "14900"
 disponibilite: stock
-image: images/volkswagen-t-cross.jpg
+image: images/volkswagen-t-cross.webp
 gallery:
-  - images/img_1423.jpeg
-  - images/img_1424.jpeg
-  - images/img_1425.jpeg
-  - images/img_1427.jpeg
-  - images/img_1428.jpeg
-  - images/img_1429.jpeg
-  - images/img_1431.jpeg
+  - images/img_1423.webp
+  - images/img_1424.webp
+  - images/img_1425.webp
+  - images/img_1427.webp
+  - images/img_1428.webp
+  - images/img_1429.webp
+  - images/img_1431.webp
 ---
