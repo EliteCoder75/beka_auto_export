@@ -13,12 +13,12 @@ exterior_color: GRIS
 interior_color: NOIR
 price: "13800"
 disponibilite: stock
-image: images/catalogue-véhicules-beka-auto-1-.jpg
+image: images/catalogue-véhicules-beka-auto-1-.webp
 gallery:
-  - images/img_1471.jpeg
-  - images/img_1472.jpeg
-  - images/img_1474.jpeg
-  - images/img_1475.jpeg
-  - images/img_1477.jpeg
-  - images/img_1481.jpeg
+  - images/img_1471.webp
+  - images/img_1472.webp
+  - images/img_1474.webp
+  - images/img_1475.webp
+  - images/img_1477.webp
+  - images/img_1481.webp
 ---
