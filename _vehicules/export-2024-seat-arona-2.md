@@ -13,5 +13,5 @@ exterior_color: "BLANC "
 interior_color: "NOIR "
 price: "12900"
 disponibilite: stock
-image: images/catalogue-véhicules-beka-auto.jpg
+image: images/catalogue-véhicules-beka-auto.webp
 ---
